@@ -14,6 +14,22 @@
 
 ## My Projects
 
+- Shop-Swift-Ecommerce - https://github.com/nagajayasree/shop-swift-ecommerce
+  - **Technologies** - Frontend: React.js/Next.js; Styling: Tailwind CSS; State Management: Local Storage/Context API; Fake Backend API: DummyJSON; Database: MongoDB; Authentication: Firebase Authentication; Payment: Stripe; Light/Dark theme; Multi-language support with i18n
+  - **Overview** - A responsive single-page React app where users can browse, filter, and view products.
+
+- ReSell Hub - https://github.com/nagajayasree/ReSellHub
+  - **Technologies** - Tech stack: Next.js (React) and Tailwind CSS on the frontend, Node.js/Express with TypeScript on the backend, MongoDB with Mongoose for data modeling, Vercel Blob for image storage, JWT for authentication, and TanStack Query for client-side data fetching and caching.
+  - **Overview** - Built ReSellHub, a peer-to-peer resale marketplace where users list items with multi-photo uploads, browse and manage their own listings, and message sellers directly to negotiate a sale through a built-in chat inbox. Implemented JWT-based authentication, image compression and cloud storage for listing photos, and a polling-based near-real-time messaging system between buyers and sellers.
+
+- Smart-Travel-Planner - https://github.com/nagajayasree/smart-travel-planner
+  - **Technologies** - Frontend: Next.js (App Router), React, TypeScript Styling: Tailwind CSS State Management: Redux Toolkit Routing: Next.js file-based routing (dynamic [id] trip routes) Authentication: Firebase Authentication Maps & Location: Leaflet (location search, trip map view) Database: Firestore
+  - **Overview** - A trip planning and destination discovery app where users create trips, build day-by-day itineraries, and manage activities with location search and map view.
+ 
+- Real-Time-Chat - https://github.com/nagajayasree/real-time-chat
+  - **Technologies** - Stack: React js, Next.js, Ably Realtime
+  - **Overview** - Build a chat interface using a free WebSocket server. Renders messages in real time, and shows typing indicators.
+
 - ECommerceApp - https://github.com/nagajayasree/ECommerceApp-React
   - **Technologies** - React, Context, Dummy API, React Router.
   - **Overview** - This website displays products and their details. Implemented search and filtering functionalities. Items will be added to the cart. State is being managed by 
@@ -21,8 +37,7 @@
 
 - SanskritCentral - https://github.com/nagajayasree/BlogApp-SanskritCentral
   - **Technologies** - React, Node.js, Express.js, MongoDB, GraphQL API, React Router, React Quill.
-  - **Overview** - This website displays feeds(blogs) list, videos list and to add a new feed into the database. When clicked on a feed card or video card it navigates to it's 
-      respective details page.
+  - **Overview** - This website displays feeds(blogs) list, videos list and to add a new feed into the database. When clicked on a feed card or video card it navigates to it's respective details page.
 
 - MflixApp - https://github.com/nagajayasree/MflixApp-MERN-GraphQL
   - **Technologies** - React, Node.js, Express.js, MongoDB, GraphQL API, React Router.
